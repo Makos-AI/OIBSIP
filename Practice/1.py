@@ -3,13 +3,13 @@
 def main():
     name = input("Enter your name: ")
     (weight, height) = getValues()
-    print("Values added")
-    print("Calculating bmi...")    
+    print("Values added\n")
+    print("Calculating bmi...\n")    
     BMI = calculate_BMI(weight, height)
-    print("Calculation complete.\n Evaluating...")
-    BMIClassification = evaluateBMI(BMI)
+    print("Calculation complete.\n Evaluating...\n")
+    BMIClass = evaluateBMI(BMI)
     print
-    print(f"Hello {name}.\nThe value of your BMI is {BMI.2f}. BMI Classification:{BMIClasification} ")
+    print(f"Hello {name}.\nThe value of your BMI is {BMI}. BMI Classification:{BMIClass} ")
 
 
 
@@ -38,3 +38,6 @@ def evaluateBMI(bmi):
         print("Invalid BMI. ")      
         
     return bmiCategory      
+
+
+main()
